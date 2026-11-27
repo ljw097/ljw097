@@ -90,7 +90,7 @@ now     = "web hacking, reversing"
 | Date | Program | Target | Type | Status | related CVE |
 |:--|:--|:--|:--|:--|:--:|
 | 2026.9~10 | Bugil Academy | 온라인 자습관리 시스템 | Multiple | Finished | private |
-| 2026.9~10 | *ngho.dev/ | @devngho | Multiple | In progress | private |
+| 2026.9~10 | *ngho.dev | @devngho | Multiple | Finished | private |
 | 2026.10 | kt_kisopenapi | @devngho | CWE-20/248 | Finished | `GHSA-cc4m-vc9p-jc3r` |
 
 <br>
