@@ -31,7 +31,8 @@ now     = "web hacking, reversing"
 <br><br>
 
 [![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=ljw097&repo=relic&show=prs_authored,prs_commented,prs_reviewed&theme=nord)](https://github.com/ljw097/relic)
-[![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=ljw097&repo=REMNANT&theme=nord)](https://github.com/ljw097/REMNANT)
+[![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=ljw097&repo=REMNANT&show=prs_authored,prs_commented,prs_reviewed&theme=nord)](https://github.com/ljw097/REMNANT)
+[![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=ljw097&repo=MOSAIC&show=prs_authored,prs_commented,prs_reviewed&theme=nord)](MOSAIC)
 
 <br>
 <!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=ljw097&theme=tokyo-night&hide_border=true&radius=10" width="100%" /> !-->
